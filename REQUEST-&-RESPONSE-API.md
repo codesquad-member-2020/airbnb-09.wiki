@@ -3,7 +3,7 @@
 
     request
     ```
-    BASE_URL
+    /api/listing
     ```
     
     response
@@ -39,7 +39,7 @@
     
     request
     ```
-    BASE_URL/search?checkin=2020-05-21&checkout=2020-05-23&adults=1&children=1&infants=1&priceMin=22599&priceMax=104727    
+    /api/listing/search?checkin=2020-05-21&checkout=2020-05-23&adults=1&children=1&infants=1&priceMin=22599&priceMax=104727    
     ```
 
     response
@@ -80,7 +80,7 @@
 
     request
     ```
-    BASE_URL/booking
+    /api/booking
    
    {
       "id": 123,
